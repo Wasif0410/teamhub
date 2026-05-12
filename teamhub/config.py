@@ -11,6 +11,7 @@ from datetime import timedelta
 # Feature modules, in load order. Migrations run in this order too, so a module
 # must come after the modules whose tables it references.
 INSTALLED_MODULES = [
+    "teamhub.modules.accounts",
 ]
 
 
