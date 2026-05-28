@@ -12,6 +12,7 @@ from datetime import timedelta
 # must come after the modules whose tables it references.
 INSTALLED_MODULES = [
     "teamhub.modules.accounts",
+    "teamhub.modules.workspaces",
 ]
 
 
