@@ -15,6 +15,7 @@ INSTALLED_MODULES = [
     "teamhub.modules.workspaces",
     "teamhub.modules.plans",
     "teamhub.modules.projects",
+    "teamhub.modules.tasks",
 ]
 
 
