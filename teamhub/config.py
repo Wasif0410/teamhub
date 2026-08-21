@@ -17,6 +17,7 @@ INSTALLED_MODULES = [
     "teamhub.modules.projects",
     "teamhub.modules.tasks",
     "teamhub.modules.comments",
+    "teamhub.modules.activity",
 ]
 
 
